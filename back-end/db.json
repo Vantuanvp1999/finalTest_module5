@@ -1,0 +1,40 @@
+{
+  "songs": [
+    {
+      "id": 1,
+      "name": "Shape of You",
+      "singer": "Ed Sheeran",
+      "composer": "Ed Sheeran",
+      "duration": "03:53",
+      "likes": 100,
+      "status": "Công khai"
+    },
+    {
+      "id": 2,
+      "name": "Blinding Lights",
+      "singer": "The Weeknd",
+      "composer": "Abel Tesfaye",
+      "duration": "03:20",
+      "likes": 200,
+      "status": "Công khai"
+    },
+    {
+      "name": "Never say never",
+      "singer": "Justin Bieber",
+      "composer": "Justin Bieber",
+      "duration": "00:12",
+      "likes": 0,
+      "status": "Công khai",
+      "id": 3
+    },
+    {
+      "name": "Rewrite the stars",
+      "singer": "James Author",
+      "composer": "Justin Bieber",
+      "duration": "01:12",
+      "likes": 0,
+      "status": "Lưu trữ",
+      "id": 4
+    }
+  ]
+}
